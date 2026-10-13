@@ -5,14 +5,12 @@
         "type": "entity",
         "term": "constitution"
     },
-    "rule": "A valid JSON file under a graph node directory counts as constitution.",
+    "rule": "A JSON file in properties.directories counts as constitution.",
     "anchor": "no-human-touch",
     "evidence": [
-        "constitution/foundations/*.json",
         "constitution/constitutive/*.json",
         "constitution/regulative-entity/*.json",
-        "constitution/regulative-process/*.json",
-        "constitution/vocabulary/*.json"
+        "constitution/regulative-process/*.json"
     ],
     "links": [],
     "violations": [
@@ -20,5 +18,11 @@
         "Constitutive rule depending on a regulative one.",
         "A constitutive criterion written or judged against anything but repository files."
     ],
-    "properties": {}
+    "properties": {
+        "directories": [
+            "constitutive",
+            "regulative-entity",
+            "regulative-process"
+        ]
+    }
 }

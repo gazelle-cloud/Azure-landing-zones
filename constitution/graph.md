@@ -85,23 +85,25 @@ platform-BigBang.yml counts as BigBang when its jobs call every workflow in prop
 
 **Subject:** constitution (entity)
 
-A valid JSON file under a graph node directory counts as constitution.
+A JSON file in properties.directories counts as constitution.
 
 **Anchor:** no-human-touch
 
 **Evidence:**
 
-- `constitution/foundations/*.json`
 - `constitution/constitutive/*.json`
 - `constitution/regulative-entity/*.json`
 - `constitution/regulative-process/*.json`
-- `constitution/vocabulary/*.json`
 
 **Violations:**
 
 - graph.md edited by hand.
 - Constitutive rule depending on a regulative one.
 - A constitutive criterion written or judged against anything but repository files.
+
+**Properties:**
+
+- directories: constitutive regulative-entity regulative-process
 
 ### eval
 
